@@ -1,0 +1,13 @@
+# AlexNet lab environment — Python 3.12 (TensorFlow does not support 3.13+/3.14)
+#
+# Setup:
+#   py -3.12 -m venv .venv
+#   .venv\Scripts\python.exe -m pip install -r requirements.txt
+#   .venv\Scripts\python.exe -m ipykernel install --user --name alexnet --display-name "Python 3.12 (AlexNet)"
+
+tensorflow==2.21.0
+keras==3.15.0
+numpy==1.26.4
+matplotlib==3.11.1
+ipykernel==7.3.0
+jupyterlab==4.6.2
